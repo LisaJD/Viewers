@@ -53,6 +53,11 @@
       "version": "3.0.0"
     },
     {
+      "packageName": "@ohif/extension-fea",
+      "default": true,
+      "version": "3.12.0-beta.113"
+    },
+    {
       "packageName": "@ohif/extension-test",
       "default": false,
       "version": "3.0.0"
@@ -85,6 +90,11 @@
     },
     {
       "packageName": "@ohif/mode-preclinical-4d"
+    },
+    {
+      "packageName": "@ohif/mode-fea",
+      "default": true,
+      "version": "3.12.0-beta.113"
     },
     {
       "packageName": "@ohif/mode-test",
